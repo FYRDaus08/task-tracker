@@ -1,7 +1,7 @@
 [
-  { "username": "student",  "password": "ims566",      "name": "Aina Sofea",      "role": "Project Lead",    "email": "aina.sofea@example.com" },
-  { "username": "lecturer", "password": "lecturer123", "name": "Dr. Lecturer",    "role": "Reviewer",        "email": "lecturer@example.com" },
-  { "username": "haziq",    "password": "haziq123",    "name": "Haziq Danial",    "role": "Developer",       "email": "haziq.danial@example.com" },
-  { "username": "mei",      "password": "mei12345",    "name": "Mei Ling",        "role": "UI/UX Designer",  "email": "mei.ling@example.com" },
-  { "name": "Farid Hakim", "role": "Tester (no login)", "username": "farid", "email": "farid.hakim@example.com" }
+  { "username": "student",  "password": "ims566",      "name": "Student",      "role": "Student",    "email": "student@student.com" },
+  { "username": "lecturer", "password": "lecturer123", "name": "Dr. Lecturer",    "role": "Reviewer",        "email": "lecturer@lecturer.com" },
+  { "username": "firdaus",    "password": "Zaq1Xsw2",    "name": "Firdaus Faisal",    "role": "IT Executive",       "email": "firdaus.faisal@netcorp.com" },
+  { "username": "mei",      "password": "mei12345",    "name": "Mei Ling",        "role": "UI/UX Designer",  "email": "mei.ling@netcorp.com" },
+  { "name": "root", "password":"Zaq1Xsw2", "role": "Tester (no login)", "username": "root", "email": "" }
 ]

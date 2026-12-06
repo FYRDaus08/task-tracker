@@ -38,12 +38,12 @@ tr.overdue-row td:first-child { border-left: 4px solid #dc2626; }
 
 /* ----- Login page ----- */
 .auth-wrap { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
-.auth-hero { background: linear-gradient(135deg, #1e1b4b 0%, var(--brand) 100%); color: #fff; display: flex; flex-direction: column; justify-content: center; padding: 3rem; }
-.auth-hero .feature i { font-size: 1.25rem; margin-right: .75rem; color: #a5b4fc; }
+.auth-tasktracker { background: linear-gradient(135deg, #1e1b4b 0%, var(--brand) 100%); color: #fff; display: flex; flex-direction: column; justify-content: center; padding: 3rem; }
+.auth-tasktracker .feature i { font-size: 1.25rem; margin-right: .75rem; color: #a5b4fc; }
 .auth-panel { display: flex; align-items: center; justify-content: center; padding: 2rem 1rem; background: #fff; }
 .auth-card { width: 100%; max-width: 400px; }
 @media (max-width: 767.98px) {
   .auth-wrap { grid-template-columns: 1fr; }
-  .auth-hero { padding: 2rem 1.5rem; }
-  .auth-hero .feature-list { display: none; }
+  .auth-tasktracker { padding: 2rem 1.5rem; }
+  .auth-tasktracker .feature-list { display: none; }
 }
