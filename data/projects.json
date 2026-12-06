@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Website Prototype",   "description": "Build the main web application interface for IMS566.", "owner": "student", "start": "2026-11-16", "end": "2026-12-20" },
+  { "id": 2, "name": "UI/UX Design",        "description": "Wireframes, colour palette and responsive layouts.",   "owner": "mei",     "start": "2026-11-09", "end": "2026-12-05" },
+  { "id": 3, "name": "Documentation",       "description": "README, test instructions and final report.",           "owner": "haziq",   "start": "2026-12-01", "end": "2026-12-28" },
+  { "id": 4, "name": "Testing & Deployment","description": "Cross-browser testing and GitHub Pages publishing.",    "owner": "farid",   "start": "2026-12-10", "end": "2026-12-30" }
+]
