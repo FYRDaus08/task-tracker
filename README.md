@@ -6,7 +6,7 @@
 TaskTrack is a small web application prototype for tracking task progress. After logging in, users see a dashboard with summary figures and charts, and can browse tasks, projects and team members. It is a front-end only prototype: there is no server or database. Data is read from JSON files in the `data/` folder using `fetch()`.
 
 ## Live website
-`https://YOUR-USERNAME.github.io/ims566-task-tracker/`
+`https://fyrdaus08.github.io/task-tracker/`
 
 ## Features
 - **Authentication:** login and register pages with validation and error feedback (invalid username/password, empty fields, password mismatch, duplicate username). Credentials are simulated (hardcoded in `data/users.json`).
@@ -51,7 +51,4 @@ data/*.json           users, projects, tasks datasets
 ```
 
 ## Run locally
-Opening the HTML files directly (`file://`) will not work, because Chrome blocks `fetch()` of local JSON. Use a local server instead, for example the VS Code **Live Server** extension (right-click `index.html` → *Open with Live Server*), or visit the GitHub Pages link.
-
-## Deploy on GitHub Pages
-Repository → **Settings → Pages** → Source: *Deploy from a branch* → Branch: `main`, folder `/ (root)` → Save.
+Please use a local server instead, for example the VS Code **Live Server** extension (right-click `index.html` → *Open with Live Server*), or visit the GitHub Pages link.
